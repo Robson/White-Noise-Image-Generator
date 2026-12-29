@@ -19,6 +19,8 @@
 
 An interactive webpage for generating images that simulate white noise. 
 
+Enable **Sparse output** to leave alternate rows and columns white, starting with the first row and column. The image dimensions stay the same.
+
 ## Live Version
 
 https://robson.plus/white-noise-image-generator/
@@ -43,6 +45,8 @@ To run this on your computer:
  * [Download the repository](https://github.com/Robson/White-Noise-Image-Generator/archive/master.zip).
  * Unzip anywhere.
  * Open *index.html* in your browser.
+
+To check sparse output, set **Columns** to 9, **Rows** to 7 and **Colours** to *Custom (2 Colours)*. Set both colours to black. With **Sparse output** checked, click **Generate**. You should see four black squares in each of rows 2, 4 and 6, in columns 2, 4, 6 and 8. Uncheck the option and generate again. The entire image should be black and the same size.
 
 ## File Descriptions
 

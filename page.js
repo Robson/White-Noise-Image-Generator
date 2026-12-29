@@ -11,6 +11,7 @@ function generate() {
 	var lengthH = document.getElementById('lengthH').value;
 	var lengthV = document.getElementById('lengthV').value;
 	var size = document.getElementById('size').value;
+	var sparse = document.getElementById('sparse').checked;
 	var context = canvas.getContext('2d');
 	var colours = d3.select("#colours").node().value;
 	var bias = d3.select("#bias").node().value;
@@ -21,8 +22,10 @@ function generate() {
 	context.fillStyle = '#ffffff';
 	context.fillRect(0, 0, lengthH * size, lengthV * size);
 
-	for (var x = 0; x < lengthH; x++) {
-		for (var y = 0; y < lengthV; y++) {
+	var start = sparse ? 1 : 0;
+	var step = sparse ? 2 : 1;
+	for (var x = start; x < lengthH; x += step) {
+		for (var y = start; y < lengthV; y += step) {
 			handleColours(colours, context, size, x, y, bias);
 		}
 	}
